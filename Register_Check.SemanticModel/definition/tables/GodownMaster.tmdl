@@ -1,0 +1,59 @@
+table GodownMaster
+	lineageTag: 2c5f62f2-8ea4-471c-bce1-788e1d3c8277
+
+	column Godown
+		dataType: string
+		lineageTag: e937ace7-6f1d-4b41-9c6d-1f057aadf8cf
+		summarizeBy: none
+		sourceColumn: Godown
+
+		annotation SummarizationSetBy = Automatic
+
+	column GdId
+		dataType: int64
+		formatString: 0
+		lineageTag: f50f0cae-7aa9-4923-828a-b4d98d561a35
+		summarizeBy: none
+		sourceColumn: GdId
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ab255d96-5ace-4f6a-8ab5-bcc87ec09c44
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		variation Variation
+			isDefault
+			relationship: 8097a302-1864-49a5-ab8e-c22785f51746
+			defaultHierarchy: LocalDateTable_f1df21dd-0753-4c46-8060-14dbd86a9f72.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 06ddac0c-b078-4bb3-b893-e0a7cd840dd4
+		summarizeBy: none
+		sourceColumn: ModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: 3d642bd1-dd3b-4765-a8d8-7b96f5b9e6e9
+			defaultHierarchy: LocalDateTable_cbd34ebb-1712-4f9f-8c41-1cbe307107a4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition GodownMaster = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-1VGDVU5\SQLEXPRESS", "LG_DB2325"),
+				    dbo_GodownMaster = Source{[Schema="dbo",Item="GodownMaster"]}[Data]
+				in
+				    dbo_GodownMaster
+
+	annotation PBI_ResultType = Table
+

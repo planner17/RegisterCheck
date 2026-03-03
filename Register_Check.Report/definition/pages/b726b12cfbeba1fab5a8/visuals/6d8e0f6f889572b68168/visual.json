@@ -1,0 +1,255 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "6d8e0f6f889572b68168",
+  "position": {
+    "x": 0,
+    "y": 312.23389034365465,
+    "z": 3000,
+    "height": 389.35939313770484,
+    "width": 1214.1046891450476,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ArticleMaster"
+                    }
+                  },
+                  "Property": "Brand"
+                }
+              },
+              "queryRef": "ArticleMaster.Brand",
+              "nativeQueryRef": "Brand"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "LedgerMaster"
+                    }
+                  },
+                  "Property": "Ledger Name"
+                }
+              },
+              "queryRef": "LedgerMaster.Ledger Name",
+              "nativeQueryRef": "Ledger Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ArticleMaster"
+                    }
+                  },
+                  "Property": "Division"
+                }
+              },
+              "queryRef": "ArticleMaster.Division",
+              "nativeQueryRef": "Division"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ArticleMaster"
+                    }
+                  },
+                  "Property": "Product Type"
+                }
+              },
+              "queryRef": "ArticleMaster.Product Type",
+              "nativeQueryRef": "Product Type"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "Qty"
+                }
+              },
+              "queryRef": "_MEASURE.QtySum",
+              "nativeQueryRef": "Qty"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "NetSale"
+                }
+              },
+              "queryRef": "_MEASURE.NetSaleSum",
+              "nativeQueryRef": "NetSale"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "TotalTax"
+                }
+              },
+              "queryRef": "_MEASURE.TotalTax",
+              "nativeQueryRef": "TotalTax"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "Gross"
+                }
+              },
+              "queryRef": "_MEASURE.GrossSaleSum",
+              "nativeQueryRef": "Gross"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "CD_Value"
+                }
+              },
+              "queryRef": "_MEASURE.CD_Value",
+              "nativeQueryRef": "CD_Value"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "Freight"
+                }
+              },
+              "queryRef": "_MEASURE.Freight",
+              "nativeQueryRef": "Freight"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "Insurance"
+                }
+              },
+              "queryRef": "_MEASURE.Insurance",
+              "nativeQueryRef": "Insurance"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "Roundoff"
+                }
+              },
+              "queryRef": "_MEASURE.Roundoff",
+              "nativeQueryRef": "Roundoff"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "courier"
+                }
+              },
+              "queryRef": "_MEASURE.courier",
+              "nativeQueryRef": "courier"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "TD"
+                }
+              },
+              "queryRef": "_MEASURE.TD",
+              "nativeQueryRef": "TD"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ArticleMaster"
+                  }
+                },
+                "Property": "Brand"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "162.00000079565922D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "ArticleMaster.Product Type"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

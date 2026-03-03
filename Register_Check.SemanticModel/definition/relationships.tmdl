@@ -1,0 +1,221 @@
+relationship 58b0ebb0-f1c5-471e-97ed-54c12b539a97
+	joinOnDateBehavior: datePartOnly
+	fromColumn: BrandMaster.CreatedDate
+	toColumn: LocalDateTable_efbf46e2-8f7c-4f2b-a11b-0860ca3fe159.Date
+
+relationship 3eb303c5-2f33-4845-9c10-757de70c01f9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: BrandMaster.ModifiedDate
+	toColumn: LocalDateTable_19f31763-519f-4c21-9946-7ddee83f2089.Date
+
+relationship 7b9a1045-aaa6-4b70-98e9-24f2ac2ab676
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CompanyMaster.CreatedDate
+	toColumn: LocalDateTable_b7c1b5a0-b2dc-48d2-a470-11c7384bf2be.Date
+
+relationship fbd486d7-513b-493b-bffe-9d87896acb56
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CompanyMaster.ModifiedDate
+	toColumn: LocalDateTable_1ab165f8-1dff-462a-9f2a-ec49b967c628.Date
+
+relationship 36e066ff-bb0b-4d0e-9c73-dcf2164df6be
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CN.'REF. DATE'
+	toColumn: LocalDateTable_a568258b-670a-4187-9982-b8d05f713a11.Date
+
+relationship 0cbd117c-eecb-403d-9dfc-70300b78e798
+	joinOnDateBehavior: datePartOnly
+	fromColumn: CN.'G.R. DATE'
+	toColumn: LocalDateTable_a212272b-4673-4fd3-8cad-e0fb1ccc0eb4.Date
+
+relationship 25bd73d8-e53d-497b-bdfd-799bf2440c3c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: DN.'REF. DATE'
+	toColumn: LocalDateTable_da11ede6-1da9-4b68-b9ac-59529f181d2d.Date
+
+relationship c5bef871-1e58-4c8f-9e29-a75773cfc192
+	joinOnDateBehavior: datePartOnly
+	fromColumn: DN.'G.R. DATE'
+	toColumn: LocalDateTable_277bb172-3299-4da9-8d7e-1dd5a5fd6654.Date
+
+relationship 8097a302-1864-49a5-ab8e-c22785f51746
+	joinOnDateBehavior: datePartOnly
+	fromColumn: GodownMaster.CreatedDate
+	toColumn: LocalDateTable_f1df21dd-0753-4c46-8060-14dbd86a9f72.Date
+
+relationship 3d642bd1-dd3b-4765-a8d8-7b96f5b9e6e9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: GodownMaster.ModifiedDate
+	toColumn: LocalDateTable_cbd34ebb-1712-4f9f-8c41-1cbe307107a4.Date
+
+relationship 69adb364-98ae-4a36-b52f-7b02f238c592
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Purchase.'REF. DATE'
+	toColumn: LocalDateTable_00159d17-0be9-41cf-9eae-cceabfdf855d.Date
+
+relationship 78ceaf12-c1cc-4019-b370-b71b71bbcda1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Purchase.'G.R. DATE'
+	toColumn: LocalDateTable_599e9cc2-8fff-4c7a-9671-598ea252cca0.Date
+
+relationship ca2b798b-e99c-435b-b3e7-d36fc7ad419e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Sales.'REF. DATE'
+	toColumn: LocalDateTable_999e7d5a-dfdc-46fa-9931-a8cc624f8223.Date
+
+relationship a9140356-e361-48df-b640-169fdb5262c6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Sales.'G.R. DATE'
+	toColumn: LocalDateTable_46fd4508-37ad-497e-ad48-bed9bc1ab5ba.Date
+
+relationship 61a6eedd-1f04-4d53-97e6-0f4d62a8acca
+	fromColumn: ArticleMaster.BrandId
+	toColumn: BrandMaster.BrandId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 1f5d4657-b36d-44cb-b6d1-63dd2b5a2dac
+	fromColumn: CN.Composite_Key
+	toColumn: ArticleMaster.Composite_Key
+
+	annotation PBI_IsFromSource = FS
+
+relationship c6123085-f41b-434c-be51-4a42965ffd3a
+	isActive: false
+	fromColumn: CN.BrandId
+	toColumn: BrandMaster.BrandId
+
+	annotation PBI_IsFromSource = FS
+
+relationship b9f0a273-0898-42ab-aacc-fa8a25c1c332
+	fromColumn: CN.CompId
+	toColumn: CompanyMaster.CompId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 6ef5dcf7-26a4-4459-83f0-a90fcaa24cd7
+	fromColumn: CN.GdId
+	toColumn: GodownMaster.GdId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 67e8c765-9ac0-4f9c-a57a-3863f73143db
+	fromColumn: CN.Lid
+	toColumn: LedgerMaster.Lid
+
+	annotation PBI_IsFromSource = FS
+
+relationship 22979931-4a0e-4c41-9143-10163bfb6e73
+	fromColumn: DN.Composite_Key
+	toColumn: ArticleMaster.Composite_Key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 8983616c-e941-4409-aa47-ebc0aeb22676
+	isActive: false
+	fromColumn: DN.BrandId
+	toColumn: BrandMaster.BrandId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 96ddda88-b3c5-4ed6-b5b4-67b95a2dd204
+	fromColumn: DN.CompId
+	toColumn: CompanyMaster.CompId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 6bf59788-5ad0-4449-b9a7-e3bcea39512e
+	fromColumn: DN.GdId
+	toColumn: GodownMaster.GdId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 7bbd15a4-9c22-4046-ae33-c57a83179c45
+	fromColumn: DN.Lid
+	toColumn: LedgerMaster.Lid
+
+	annotation PBI_IsFromSource = FS
+
+relationship 183aa250-29a6-492d-afd8-3c06a23cfe19
+	fromColumn: Purchase.Composite_Key
+	toColumn: ArticleMaster.Composite_Key
+
+	annotation PBI_IsFromSource = FS
+
+relationship f4000d3b-98d2-45c1-b90d-d48effac1e83
+	isActive: false
+	fromColumn: Purchase.BrandId
+	toColumn: BrandMaster.BrandId
+
+	annotation PBI_IsFromSource = FS
+
+relationship f8307a3b-56ef-465a-84f6-75ba17efb621
+	fromColumn: Purchase.CompId
+	toColumn: CompanyMaster.CompId
+
+	annotation PBI_IsFromSource = FS
+
+relationship e5edcc91-330f-4917-a9f6-d8a3c27c40dd
+	fromColumn: Purchase.GdId
+	toColumn: GodownMaster.GdId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 5ab45d50-537f-4859-8311-d9250c91d766
+	fromColumn: Purchase.Lid
+	toColumn: LedgerMaster.Lid
+
+	annotation PBI_IsFromSource = FS
+
+relationship 32394008-0d77-466e-aca7-be5756b12ad6
+	fromColumn: Sales.Composite_Key
+	toColumn: ArticleMaster.Composite_Key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 30e10193-2068-4f51-8990-be4c2d237ada
+	isActive: false
+	fromColumn: Sales.BrandId
+	toColumn: BrandMaster.BrandId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 16c06600-b8bc-4fb6-958c-7d46ef129ac2
+	fromColumn: Sales.CompId
+	toColumn: CompanyMaster.CompId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 615ca869-97d4-4dd5-a5e4-19bceb2d92fd
+	fromColumn: Sales.GdId
+	toColumn: GodownMaster.GdId
+
+	annotation PBI_IsFromSource = FS
+
+relationship 4d8232e7-fdee-42b6-a6cf-615ae3fc477b
+	fromColumn: Sales.Lid
+	toColumn: LedgerMaster.Lid
+
+	annotation PBI_IsFromSource = FS
+
+relationship a4a19149-c1e7-44e9-a377-701a6b78f50e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Calendar.Date
+	toColumn: LocalDateTable_d9ea2c47-a1b3-47e2-94c2-73f944179cda.Date
+
+relationship a207b9db-9c6d-c7d5-ee83-e6f68a6b7e4b
+	fromColumn: CN.'INV DATE'
+	toColumn: Calendar.Date
+
+relationship b8a71ef3-5ec6-e7c7-ee36-997b41ef72fd
+	fromColumn: DN.'INV DATE'
+	toColumn: Calendar.Date
+
+relationship 0ab933e9-4298-be01-ceb9-ecdaa0a5764c
+	fromColumn: Purchase.'INV DATE'
+	toColumn: Calendar.Date
+
+relationship 9d11434f-7a26-1ffa-6f44-71224cbb14dd
+	fromColumn: Sales.'INV DATE'
+	toColumn: Calendar.Date
+

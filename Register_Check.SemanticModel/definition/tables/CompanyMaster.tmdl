@@ -1,0 +1,75 @@
+table CompanyMaster
+	lineageTag: b1f4ef28-b5c6-4e1d-bc22-a8f0ad56a5d9
+
+	column 'BRANCH NAME'
+		dataType: string
+		lineageTag: 342d17b3-d44f-4649-821f-cb0e263df0f2
+		summarizeBy: none
+		sourceColumn: BRANCH NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trade
+		dataType: string
+		lineageTag: 3906daed-21e9-4ff6-bff4-1a9a6c4a959f
+		summarizeBy: none
+		sourceColumn: Trade
+
+		annotation SummarizationSetBy = Automatic
+
+	column Retail
+		dataType: string
+		lineageTag: f0a51607-1434-461f-bc60-87411b34aaae
+		summarizeBy: none
+		sourceColumn: Retail
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompId
+		dataType: int64
+		formatString: 0
+		lineageTag: f6200634-4770-40b2-982f-de5c7d41cbca
+		summarizeBy: none
+		sourceColumn: CompId
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 35383214-14fa-45d2-b6d6-92c08fc71f65
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		variation Variation
+			isDefault
+			relationship: 7b9a1045-aaa6-4b70-98e9-24f2ac2ab676
+			defaultHierarchy: LocalDateTable_b7c1b5a0-b2dc-48d2-a470-11c7384bf2be.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b930904b-5f58-47b8-9aa4-b9e7033a1478
+		summarizeBy: none
+		sourceColumn: ModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: fbd486d7-513b-493b-bffe-9d87896acb56
+			defaultHierarchy: LocalDateTable_1ab165f8-1dff-462a-9f2a-ec49b967c628.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition CompanyMaster = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-1VGDVU5\SQLEXPRESS", "LG_DB2325"),
+				    dbo_CompanyMaster = Source{[Schema="dbo",Item="CompanyMaster"]}[Data]
+				in
+				    dbo_CompanyMaster
+
+	annotation PBI_ResultType = Table
+

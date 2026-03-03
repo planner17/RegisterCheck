@@ -1,0 +1,230 @@
+table ArticleMaster
+	lineageTag: 7db3b181-9b55-4f6a-9928-0729ef16ecf9
+
+	column 'HSN Code'
+		dataType: string
+		lineageTag: 95f2a668-af11-4cbf-b187-2b31fd3b2f15
+		summarizeBy: none
+		sourceColumn: HSN Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column UPC
+		dataType: string
+		lineageTag: f6ad714d-6b19-4a70-a66e-5d27d6b09f23
+		summarizeBy: none
+		sourceColumn: UPC
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Item Name'
+		dataType: string
+		lineageTag: 8dcdec4f-1499-44e4-802c-ac667dbb63e6
+		summarizeBy: none
+		sourceColumn: Item Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 98be315c-b726-47d5-a86d-9ec82ed521c2
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season
+		dataType: string
+		lineageTag: f9372312-c281-4ec0-a093-f930f9300dd2
+		summarizeBy: none
+		sourceColumn: Season
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Item Class'
+		dataType: string
+		lineageTag: b88067a8-2d3f-4207-afb1-d15551098c9b
+		summarizeBy: none
+		sourceColumn: Item Class
+
+		annotation SummarizationSetBy = Automatic
+
+	column Size
+		dataType: string
+		lineageTag: f7c8afaf-933d-4dc0-9444-81c866d14082
+		summarizeBy: none
+		sourceColumn: Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column MRP
+		dataType: int64
+		formatString: 0
+		lineageTag: 937f310e-d061-4ca3-b5c7-fae4f90d3e8f
+		summarizeBy: sum
+		sourceColumn: MRP
+
+		annotation SummarizationSetBy = Automatic
+
+	column STYLE
+		dataType: string
+		lineageTag: 3beb3014-bc4b-43f7-a53b-40aefb1be6e2
+		summarizeBy: none
+		sourceColumn: STYLE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Color Name'
+		dataType: string
+		lineageTag: de883607-2f4b-4f82-a655-168df8d32518
+		summarizeBy: none
+		sourceColumn: Color Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Season2
+		dataType: string
+		lineageTag: b1da5847-c553-4bf8-8da0-29b05cdd787e
+		summarizeBy: none
+		sourceColumn: Season2
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Type'
+		dataType: string
+		lineageTag: 074390fa-5a9f-44ae-94ca-3a569871becd
+		summarizeBy: none
+		sourceColumn: Product Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weather
+		dataType: string
+		lineageTag: 8acc5998-2886-4895-b4d5-fd262cf90f5b
+		summarizeBy: none
+		sourceColumn: Weather
+
+		annotation SummarizationSetBy = Automatic
+
+	column Brand
+		dataType: string
+		lineageTag: efd60f8e-b24d-403a-8031-9cd85bb14235
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column Division
+		dataType: string
+		lineageTag: 9094066d-874e-43b6-b51c-0f1158354704
+		summarizeBy: none
+		sourceColumn: Division
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 40ac888f-fd81-4a03-a2ce-967ec5ddf499
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Sub Category'
+		dataType: string
+		lineageTag: 98efc50c-1d10-4d4e-b031-601352d6f844
+		summarizeBy: none
+		sourceColumn: Sub Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tally Item Name'
+		dataType: string
+		lineageTag: dc3576ca-b1fd-4352-9aad-7c97b536fea6
+		summarizeBy: none
+		sourceColumn: Tally Item Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MRP Group'
+		dataType: string
+		lineageTag: 7cc824fa-dc9e-482c-9f0d-b004a6f3b233
+		summarizeBy: none
+		sourceColumn: MRP Group
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		lineageTag: d3972b0f-428f-43ab-8b35-303283ea918e
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column CGST
+		dataType: double
+		lineageTag: 7f96911a-cf9b-4b00-ad4b-00c39060fbe7
+		summarizeBy: sum
+		sourceColumn: CGST
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SGST
+		dataType: double
+		lineageTag: 0eb36b9e-1099-458d-8703-d1d9d229bfd8
+		summarizeBy: sum
+		sourceColumn: SGST
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column IGST
+		dataType: double
+		lineageTag: 1d61324d-f220-4663-8f1d-1da76f4cb28e
+		summarizeBy: sum
+		sourceColumn: IGST
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column UNIT
+		dataType: string
+		lineageTag: 85ad0804-0041-4f10-b614-b7c068ec8a1a
+		summarizeBy: none
+		sourceColumn: UNIT
+
+		annotation SummarizationSetBy = Automatic
+
+	column Composite_Key
+		dataType: string
+		lineageTag: 99799e98-5f86-456d-b378-8ce75d638fd8
+		summarizeBy: none
+		sourceColumn: Composite_Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column BrandId
+		dataType: int64
+		formatString: 0
+		lineageTag: 791ecc3f-2c57-40ce-8b8c-830528531e0f
+		summarizeBy: none
+		sourceColumn: BrandId
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ArticleMaster = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-1VGDVU5\SQLEXPRESS", "LG_DB2325"),
+				    dbo_ArticleMaster = Source{[Schema="dbo",Item="ArticleMaster"]}[Data]
+				in
+				    dbo_ArticleMaster
+
+	annotation PBI_ResultType = Table
+

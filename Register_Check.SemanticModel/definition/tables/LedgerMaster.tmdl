@@ -1,0 +1,223 @@
+table LedgerMaster
+	lineageTag: 8c47836a-927d-431a-a5ea-9f9da1e93d9f
+
+	column 'Ledger Name'
+		dataType: string
+		lineageTag: b222382f-48c7-41a0-938e-d3ddea18ec25
+		summarizeBy: none
+		sourceColumn: Ledger Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Company
+		dataType: string
+		lineageTag: ea5a6303-c7d9-478a-902d-d092eaa3af6f
+		summarizeBy: none
+		sourceColumn: Company
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ledger Status'
+		dataType: string
+		lineageTag: d7d7ce43-d894-41e7-a0ed-b71d80c01835
+		summarizeBy: none
+		sourceColumn: Ledger Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GSTIN No.'
+		dataType: string
+		lineageTag: 7af44747-e7a6-4582-9761-aaf779a78cb1
+		summarizeBy: none
+		sourceColumn: GSTIN No.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Legal Status'
+		dataType: string
+		lineageTag: 70f31300-eaa7-4dd9-8672-44b54ac9aaa3
+		summarizeBy: none
+		sourceColumn: Legal Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Taxpayer Type'
+		dataType: string
+		lineageTag: c7157583-7bff-422f-a891-e939288cbd63
+		summarizeBy: none
+		sourceColumn: Taxpayer Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Profile
+		dataType: string
+		lineageTag: 3d7bc5da-28f5-4ef7-a01d-a7095fa5d58a
+		summarizeBy: none
+		sourceColumn: Profile
+
+		annotation SummarizationSetBy = Automatic
+
+	column Territory
+		dataType: string
+		lineageTag: 5307779f-762c-415b-a77b-cdb53a428b64
+		summarizeBy: none
+		sourceColumn: Territory
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Billing Address'
+		dataType: string
+		lineageTag: 1afb75b2-d5e7-4429-a936-93f37a95048e
+		summarizeBy: none
+		sourceColumn: Billing Address
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pincode
+		dataType: string
+		lineageTag: 2cc35a96-8476-4b50-b325-a44977573c95
+		summarizeBy: none
+		sourceColumn: Pincode
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Billing Address (Tally)'
+		dataType: string
+		lineageTag: 69e72d8a-3a8a-4a40-8c67-d8cc5c8d1be7
+		summarizeBy: none
+		sourceColumn: Billing Address (Tally)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'City Name'
+		dataType: string
+		lineageTag: 09caf8d0-ba62-49da-ab3d-866428bbfc4b
+		summarizeBy: none
+		sourceColumn: City Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'State Name'
+		dataType: string
+		lineageTag: c39b024d-66d2-4241-ac2e-dafec98898ee
+		summarizeBy: none
+		sourceColumn: State Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Phone No.'
+		dataType: string
+		lineageTag: 5667523d-d5ed-42cd-92a0-0da8c2f88788
+		summarizeBy: none
+		sourceColumn: Phone No.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mobile No'
+		dataType: string
+		lineageTag: cff06d83-af34-485f-8ca4-c1b71309d878
+		summarizeBy: none
+		sourceColumn: Mobile No
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Country Name'
+		dataType: string
+		lineageTag: 1f784db3-d1fe-4136-9cd6-497dd18975f1
+		summarizeBy: none
+		sourceColumn: Country Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Key Title'
+		dataType: string
+		lineageTag: 04278f45-3531-406a-ad8e-3493e4c1c267
+		summarizeBy: none
+		sourceColumn: Key Title
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Contact Person'
+		dataType: string
+		lineageTag: 52022cc5-7530-48c1-98ea-b7c3a6d91ac1
+		summarizeBy: none
+		sourceColumn: Contact Person
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Email iD'
+		dataType: string
+		lineageTag: 198e1976-019f-43fc-a5bb-276a5b1cddbe
+		summarizeBy: none
+		sourceColumn: Email iD
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prop Name'
+		dataType: string
+		lineageTag: 54465d1c-5b9a-457e-aa50-033d0ffcf63d
+		summarizeBy: none
+		sourceColumn: Prop Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Business Sale Type'
+		dataType: string
+		lineageTag: 807d8566-3de5-42ad-84a4-cac0c1d34e4e
+		summarizeBy: none
+		sourceColumn: Business Sale Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 9ed5c178-aa4b-4f46-a00d-cb23acf2179b
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column ForAnalysis
+		dataType: string
+		lineageTag: 1d572dc0-aa3d-49f6-b9c9-4b27dfce1771
+		summarizeBy: none
+		sourceColumn: ForAnalysis
+
+		annotation SummarizationSetBy = Automatic
+
+	column ForCompliance
+		dataType: string
+		lineageTag: 26690449-630a-4342-840b-c81c844d8629
+		summarizeBy: none
+		sourceColumn: ForCompliance
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Ledger Name Wizapp'
+		dataType: string
+		lineageTag: a23eeb69-9a80-4a20-8768-4382b938f6a4
+		summarizeBy: none
+		sourceColumn: Ledger Name Wizapp
+
+		annotation SummarizationSetBy = Automatic
+
+	column Lid
+		dataType: int64
+		formatString: 0
+		lineageTag: a1b5cf77-cb0c-446a-8385-c3cfeddec62c
+		summarizeBy: none
+		sourceColumn: Lid
+
+		annotation SummarizationSetBy = Automatic
+
+	partition LedgerMaster = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-1VGDVU5\SQLEXPRESS", "LG_DB2325"),
+				    dbo_LedgerMaster = Source{[Schema="dbo",Item="LedgerMaster"]}[Data]
+				in
+				    dbo_LedgerMaster
+
+	annotation PBI_ResultType = Table
+

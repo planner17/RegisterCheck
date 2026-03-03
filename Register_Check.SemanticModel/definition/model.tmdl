@@ -1,0 +1,45 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["ArticleMaster","BrandMaster","CompanyMaster","CN","DN","GodownMaster","LedgerMaster","Purchase","Sales","_TRANS_TYPE","_MEASURE"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table ArticleMaster
+ref table BrandMaster
+ref table DateTableTemplate_0b358f8f-b80b-4244-96ef-fae9c5bacb26
+ref table LocalDateTable_efbf46e2-8f7c-4f2b-a11b-0860ca3fe159
+ref table LocalDateTable_19f31763-519f-4c21-9946-7ddee83f2089
+ref table CompanyMaster
+ref table LocalDateTable_b7c1b5a0-b2dc-48d2-a470-11c7384bf2be
+ref table LocalDateTable_1ab165f8-1dff-462a-9f2a-ec49b967c628
+ref table CN
+ref table LocalDateTable_a568258b-670a-4187-9982-b8d05f713a11
+ref table LocalDateTable_a212272b-4673-4fd3-8cad-e0fb1ccc0eb4
+ref table DN
+ref table LocalDateTable_da11ede6-1da9-4b68-b9ac-59529f181d2d
+ref table LocalDateTable_277bb172-3299-4da9-8d7e-1dd5a5fd6654
+ref table GodownMaster
+ref table LocalDateTable_f1df21dd-0753-4c46-8060-14dbd86a9f72
+ref table LocalDateTable_cbd34ebb-1712-4f9f-8c41-1cbe307107a4
+ref table LedgerMaster
+ref table Purchase
+ref table LocalDateTable_00159d17-0be9-41cf-9eae-cceabfdf855d
+ref table LocalDateTable_599e9cc2-8fff-4c7a-9671-598ea252cca0
+ref table Sales
+ref table LocalDateTable_999e7d5a-dfdc-46fa-9931-a8cc624f8223
+ref table LocalDateTable_46fd4508-37ad-497e-ad48-bed9bc1ab5ba
+ref table Calendar
+ref table LocalDateTable_d9ea2c47-a1b3-47e2-94c2-73f944179cda
+ref table _TRANS_TYPE
+ref table _MEASURE
+
+ref cultureInfo en-US
+

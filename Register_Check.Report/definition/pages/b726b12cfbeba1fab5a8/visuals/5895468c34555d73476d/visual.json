@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "5895468c34555d73476d",
+  "position": {
+    "x": 11.666666666666668,
+    "y": 145.83333333333334,
+    "z": 0,
+    "height": 178.33333333333334,
+    "width": 568.33333333333337,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CompanyMaster"
+                    }
+                  },
+                  "Property": "BRANCH NAME"
+                }
+              },
+              "queryRef": "CompanyMaster.BRANCH NAME",
+              "nativeQueryRef": "BRANCH NAME"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "Qty"
+                }
+              },
+              "queryRef": "_MEASURE.QtySum",
+              "nativeQueryRef": "Qty"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "NetSale"
+                }
+              },
+              "queryRef": "_MEASURE.NetSaleSum",
+              "nativeQueryRef": "NetSale"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_MEASURE"
+                    }
+                  },
+                  "Property": "Gross"
+                }
+              },
+              "queryRef": "_MEASURE.GrossSaleSum",
+              "nativeQueryRef": "Gross"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "CompanyMaster"
+                  }
+                },
+                "Property": "BRANCH NAME"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,22 @@
+table _TRANS_TYPE
+	lineageTag: b19642a9-3712-4c59-b62f-4caa75252217
+
+	column TRANSACTION_TYPE
+		dataType: string
+		lineageTag: 06c78643-501f-4b4a-aa25-db36c5377ded
+		summarizeBy: none
+		sourceColumn: TRANSACTION_TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _TRANS_TYPE = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WCnb0cQ1WitWJVgoIDXL2cAx2BXOc/cCUC5CKBQA=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [TRANSACTION_TYPE = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"TRANSACTION_TYPE", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

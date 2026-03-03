@@ -1,0 +1,602 @@
+table Purchase
+	lineageTag: c62f40d2-e2fd-4ab4-a7ea-46faa231ab43
+
+	column 'BRANCH NAME'
+		dataType: string
+		lineageTag: 720ea194-9948-4e0d-9446-5e82dbd2a08f
+		summarizeBy: none
+		sourceColumn: BRANCH NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ACC CODE'
+		dataType: string
+		lineageTag: 78772031-7206-4fe3-aaa6-16a7c1e95119
+		summarizeBy: none
+		sourceColumn: ACC CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PARTY NAME'
+		dataType: string
+		lineageTag: fe3411a0-a6f4-40f1-9602-0254e40c1cbe
+		summarizeBy: none
+		sourceColumn: PARTY NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column CITY
+		dataType: string
+		lineageTag: 30539f06-fdf6-4ee6-a4e4-93d3bbc527a6
+		summarizeBy: none
+		sourceColumn: CITY
+
+		annotation SummarizationSetBy = Automatic
+
+	column TERRITORY
+		dataType: string
+		lineageTag: f3dc99d7-86b4-4751-8f9c-3321f253c20c
+		summarizeBy: none
+		sourceColumn: TERRITORY
+
+		annotation SummarizationSetBy = Automatic
+
+	column STATE
+		dataType: string
+		lineageTag: e6097507-8121-4c5e-9286-87c8dd631397
+		summarizeBy: none
+		sourceColumn: STATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column GSTIN
+		dataType: string
+		lineageTag: 79974345-e925-444e-a33d-26d9538e96a2
+		summarizeBy: none
+		sourceColumn: GSTIN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ACCOUNT TIPE'
+		dataType: string
+		lineageTag: 15c532b7-bcc8-4d37-960d-cc942c891919
+		summarizeBy: none
+		sourceColumn: ACCOUNT TIPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'INV DATE'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 495ca49b-06ee-464c-a656-242de1aee8c2
+		summarizeBy: none
+		sourceColumn: INV DATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'INV MONTH'
+		dataType: string
+		lineageTag: 7c749b0c-f989-44a3-8d6f-e059c4df7ebf
+		summarizeBy: none
+		sourceColumn: INV MONTH
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'INV NO.'
+		dataType: string
+		lineageTag: 16e5957b-32fe-4387-a2e7-7ed1fec75a54
+		summarizeBy: none
+		sourceColumn: INV NO.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'REF. NO.'
+		dataType: string
+		lineageTag: 94cc18b5-3af3-4e3e-a0c0-1aaee34b8132
+		summarizeBy: none
+		sourceColumn: REF. NO.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'REF. DATE'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b0c8a1a9-5f01-45c4-a75c-bc55a34aa452
+		summarizeBy: none
+		sourceColumn: REF. DATE
+
+		variation Variation
+			isDefault
+			relationship: 69adb364-98ae-4a36-b52f-7b02f238c592
+			defaultHierarchy: LocalDateTable_00159d17-0be9-41cf-9eae-cceabfdf855d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'INV TYPE'
+		dataType: string
+		lineageTag: 9f6a9715-3448-45af-846b-ed6be1467fc3
+		summarizeBy: none
+		sourceColumn: INV TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TAX FORMAT'
+		dataType: string
+		lineageTag: fe06ace6-5229-4663-96c5-b7a2371cba3a
+		summarizeBy: none
+		sourceColumn: TAX FORMAT
+
+		annotation SummarizationSetBy = Automatic
+
+	column BRAND
+		dataType: string
+		lineageTag: 0d40749e-efee-4547-ba48-fef23a33083b
+		summarizeBy: none
+		sourceColumn: BRAND
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'METARIAL TYPE'
+		dataType: string
+		lineageTag: 3b38e008-e405-479f-9001-538130a29f76
+		summarizeBy: none
+		sourceColumn: METARIAL TYPE
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIVISON
+		dataType: string
+		lineageTag: 9a93e302-a708-4ce6-b802-6a015eb17b9d
+		summarizeBy: none
+		sourceColumn: DIVISON
+
+		annotation SummarizationSetBy = Automatic
+
+	column STYLE
+		dataType: string
+		lineageTag: ed0e651d-77b4-45bd-9a57-1fa609ec7795
+		summarizeBy: none
+		sourceColumn: STYLE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'MRP GROUP'
+		dataType: string
+		lineageTag: f749b30c-a91a-4b00-9731-7c98b3d7e7e0
+		summarizeBy: none
+		sourceColumn: MRP GROUP
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORY
+		dataType: string
+		lineageTag: f09d5c77-a64c-4cb3-9921-4e732771714c
+		summarizeBy: none
+		sourceColumn: CATEGORY
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SUB CATEGORY'
+		dataType: string
+		lineageTag: f8f329e8-1e61-4f50-849f-37f17f5f86f0
+		summarizeBy: none
+		sourceColumn: SUB CATEGORY
+
+		annotation SummarizationSetBy = Automatic
+
+	column TAX
+		dataType: string
+		lineageTag: cfa09fc1-1259-4c6f-b9cd-1ffaec3eb38f
+		summarizeBy: none
+		sourceColumn: TAX
+
+		annotation SummarizationSetBy = Automatic
+
+	column SEASON
+		dataType: string
+		lineageTag: 96d5bc0f-1c5c-4df2-868e-3118e5807ac5
+		summarizeBy: none
+		sourceColumn: SEASON
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SEASON 2'
+		dataType: string
+		lineageTag: 6178eb9b-0fdf-43f0-adbc-9c2e072976b0
+		summarizeBy: none
+		sourceColumn: SEASON 2
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ITEM CLASS GROUP'
+		dataType: string
+		lineageTag: 5eb7d7eb-5bf3-4762-8980-a49438fec8ce
+		summarizeBy: none
+		sourceColumn: ITEM CLASS GROUP
+
+		annotation SummarizationSetBy = Automatic
+
+	column GENDER
+		dataType: string
+		lineageTag: 722fe00a-5618-4766-9e60-322b11940ddd
+		summarizeBy: none
+		sourceColumn: GENDER
+
+		annotation SummarizationSetBy = Automatic
+
+	column HSN
+		dataType: string
+		lineageTag: 81e21075-dc4a-4d47-84fb-c8605317df8b
+		summarizeBy: none
+		sourceColumn: HSN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ITEM CODE'
+		dataType: string
+		lineageTag: 610e871f-cd9c-4bbe-94d6-36ae908b0bee
+		summarizeBy: none
+		sourceColumn: ITEM CODE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ARTICLE NAME'
+		dataType: string
+		lineageTag: c23f5fea-abf7-49bc-b484-144f05887473
+		summarizeBy: none
+		sourceColumn: ARTICLE NAME
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ITEM DESCRIPTION'
+		dataType: string
+		lineageTag: 11a234e3-18c3-4b44-be1b-1ead3f0c306a
+		summarizeBy: none
+		sourceColumn: ITEM DESCRIPTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column MRP
+		dataType: double
+		lineageTag: 87a4cba8-5059-4532-9435-a4daffccf5e4
+		summarizeBy: sum
+		sourceColumn: MRP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'PACK / SIZE'
+		dataType: string
+		lineageTag: 4de5d55e-3516-4069-a1ac-f9866bc88082
+		summarizeBy: none
+		sourceColumn: PACK / SIZE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SALE QUANTITY'
+		dataType: double
+		lineageTag: a701fcdc-0b4c-42ea-9d4e-420537760e35
+		summarizeBy: sum
+		sourceColumn: SALE QUANTITY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'FREE PAIRS QUANTITY'
+		dataType: double
+		lineageTag: 5a7842ec-71b0-4b8b-b8c0-c99fb0bd5cf7
+		summarizeBy: sum
+		sourceColumn: FREE PAIRS QUANTITY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'TOTAL SALE QUANTITY'
+		dataType: double
+		lineageTag: e75eb353-880d-40aa-b450-204f8a6910e1
+		summarizeBy: sum
+		sourceColumn: TOTAL SALE QUANTITY
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column RATE
+		dataType: double
+		lineageTag: 6e38a58a-4df9-472c-a1a6-953a1c804a1d
+		summarizeBy: sum
+		sourceColumn: RATE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'NET SALE  AMOUNT'
+		dataType: double
+		lineageTag: 90d5f906-a282-48d5-84af-5c1881a4b912
+		summarizeBy: sum
+		sourceColumn: NET SALE  AMOUNT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CGST+SGST
+		dataType: double
+		lineageTag: 48c39b98-65eb-404c-ad77-b48a6fc214ba
+		summarizeBy: sum
+		sourceColumn: CGST+SGST
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'GROSS SALE AMOUNT'
+		dataType: double
+		lineageTag: 4771dfa5-d938-4c3f-a2c0-77c312cc4172
+		summarizeBy: sum
+		sourceColumn: GROSS SALE AMOUNT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DISCOUNT
+		dataType: double
+		lineageTag: 4b19f26e-56d4-418c-9b07-40d61ddbb086
+		summarizeBy: sum
+		sourceColumn: DISCOUNT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'GST PER'
+		dataType: double
+		lineageTag: bcae33eb-6067-40a6-9ac4-9ae5e6bbe632
+		summarizeBy: sum
+		sourceColumn: GST PER
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'NET DIS'
+		dataType: double
+		lineageTag: 35ac879b-b24d-4ef2-a252-d6e46b350aaa
+		summarizeBy: sum
+		sourceColumn: NET DIS
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column DISC
+		dataType: double
+		lineageTag: 0902c769-a33d-4235-8290-d70c2fa0b5ae
+		summarizeBy: sum
+		sourceColumn: DISC
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'CD VALUE'
+		dataType: double
+		lineageTag: ea8040be-153c-43a6-bba0-41527276f4a8
+		summarizeBy: sum
+		sourceColumn: CD VALUE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'MRP VALUE'
+		dataType: double
+		lineageTag: a3a6936c-93bb-4752-b93a-8f4de562395c
+		summarizeBy: sum
+		sourceColumn: MRP VALUE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'FREE PAIRS  MRP VALUE'
+		dataType: double
+		lineageTag: 96924553-a39a-4014-a4c1-ee1c58f616b6
+		summarizeBy: sum
+		sourceColumn: FREE PAIRS  MRP VALUE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'G.R. NO.'
+		dataType: string
+		lineageTag: 619293e9-f858-4729-b4cf-6b9feb6fc799
+		summarizeBy: none
+		sourceColumn: G.R. NO.
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'G.R. DATE'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2c2af820-be7f-4df1-8ec4-fcee8a4c9698
+		summarizeBy: none
+		sourceColumn: G.R. DATE
+
+		variation Variation
+			isDefault
+			relationship: 78ceaf12-c1cc-4019-b370-b71b71bbcda1
+			defaultHierarchy: LocalDateTable_599e9cc2-8fff-4c7a-9671-598ea252cca0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column TRANSPORT
+		dataType: string
+		lineageTag: 8a9775f6-e8c8-4560-a9c1-f33906bee871
+		summarizeBy: none
+		sourceColumn: TRANSPORT
+
+		annotation SummarizationSetBy = Automatic
+
+	column FREIGHT
+		dataType: double
+		lineageTag: 09441c76-6235-4629-95f3-aaff40401945
+		summarizeBy: sum
+		sourceColumn: FREIGHT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column INSURANCE
+		dataType: double
+		lineageTag: 4d63f58f-7037-4052-b83f-bd74e5146adc
+		summarizeBy: sum
+		sourceColumn: INSURANCE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ROUNDOFF
+		dataType: double
+		lineageTag: 22d93868-7167-40ef-80e1-87ba8fc056fd
+		summarizeBy: sum
+		sourceColumn: ROUNDOFF
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column COURIER
+		dataType: double
+		lineageTag: c8c753d5-832c-4eb6-a35e-d4a5ef94a3b7
+		summarizeBy: sum
+		sourceColumn: COURIER
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CD%
+		dataType: double
+		lineageTag: a03c7812-5640-42ff-9bd3-c6631b90f1a3
+		summarizeBy: sum
+		sourceColumn: CD%
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TD%
+		dataType: double
+		lineageTag: 5cf05a55-942a-4259-8ae0-a245ab93724f
+		summarizeBy: sum
+		sourceColumn: TD%
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'WAYBILL NO.'
+		dataType: string
+		lineageTag: cf9f70df-dc36-47b5-a53d-5daee840a0f8
+		summarizeBy: none
+		sourceColumn: WAYBILL NO.
+
+		annotation SummarizationSetBy = Automatic
+
+	column WareHouse
+		dataType: string
+		lineageTag: 1a55dbc5-1443-4297-a8e4-5df8cb8d27e6
+		summarizeBy: none
+		sourceColumn: WareHouse
+
+		annotation SummarizationSetBy = Automatic
+
+	column FY
+		dataType: string
+		lineageTag: 3b4950a5-1061-4c60-9f37-909e94928cb2
+		summarizeBy: none
+		sourceColumn: FY
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PARTY NAME WIZAPP'
+		dataType: string
+		lineageTag: 0e234b22-6fe8-4480-888f-9b13ef034ac4
+		summarizeBy: none
+		sourceColumn: PARTY NAME WIZAPP
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: bc8369ac-23ab-4e5e-b014-827a347d398d
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Composite_Key
+		dataType: string
+		lineageTag: 2ea40aa3-6810-4c68-9aa9-406e2f3b5010
+		summarizeBy: none
+		sourceColumn: Composite_Key
+
+		annotation SummarizationSetBy = Automatic
+
+	column Lid
+		dataType: int64
+		formatString: 0
+		lineageTag: 73b3bdc5-4244-4b2e-815f-e30c591452d3
+		summarizeBy: none
+		sourceColumn: Lid
+
+		annotation SummarizationSetBy = Automatic
+
+	column CompId
+		dataType: int64
+		formatString: 0
+		lineageTag: 62ee360d-05f6-4b52-a127-9f7bbb525ec7
+		summarizeBy: none
+		sourceColumn: CompId
+
+		annotation SummarizationSetBy = Automatic
+
+	column BrandId
+		dataType: int64
+		formatString: 0
+		lineageTag: e04a30d5-3e7e-4f7d-9ddc-3914d6b455f7
+		summarizeBy: count
+		sourceColumn: BrandId
+
+		annotation SummarizationSetBy = Automatic
+
+	column GdId
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a255776-cfa8-488a-b29b-af1892ddf450
+		summarizeBy: none
+		sourceColumn: GdId
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Purchase = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-1VGDVU5\SQLEXPRESS", "LG_DB2325"),
+				    dbo_Purchase = Source{[Schema="dbo",Item="Purchase"]}[Data]
+				in
+				    dbo_Purchase
+
+	annotation PBI_ResultType = Table
+

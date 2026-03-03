@@ -1,0 +1,59 @@
+table BrandMaster
+	lineageTag: 9bfc8659-0c9f-4194-a72d-f8e44cca47f6
+
+	column Brand
+		dataType: string
+		lineageTag: 6247a621-7069-49f8-bcac-593206c3a047
+		summarizeBy: none
+		sourceColumn: Brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column BrandId
+		dataType: int64
+		formatString: 0
+		lineageTag: a4cf302d-aefd-4165-a5da-998732f44055
+		summarizeBy: none
+		sourceColumn: BrandId
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e07d379a-9b1b-49ce-9950-19d130d7e71d
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		variation Variation
+			isDefault
+			relationship: 58b0ebb0-f1c5-471e-97ed-54c12b539a97
+			defaultHierarchy: LocalDateTable_efbf46e2-8f7c-4f2b-a11b-0860ca3fe159.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column ModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 054ed5b5-5b51-424d-ba36-33492d865cd2
+		summarizeBy: none
+		sourceColumn: ModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: 3eb303c5-2f33-4845-9c10-757de70c01f9
+			defaultHierarchy: LocalDateTable_19f31763-519f-4c21-9946-7ddee83f2089.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition BrandMaster = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-1VGDVU5\SQLEXPRESS", "LG_DB2325"),
+				    dbo_BrandMaster = Source{[Schema="dbo",Item="BrandMaster"]}[Data]
+				in
+				    dbo_BrandMaster
+
+	annotation PBI_ResultType = Table
+

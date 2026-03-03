@@ -1,0 +1,195 @@
+table _MEASURE
+	lineageTag: 002e3d97-5d98-4715-92cd-73871172cfda
+
+	measure Qty =
+			
+			var _CN = CALCULATE(SUM(CN[TOTAL SALE QUANTITY]))
+			VAR _DN = CALCULATE(SUM(DN[TOTAL SALE QUANTITY]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[TOTAL SALE QUANTITY]))
+			VAR _SALE = CALCULATE(SUM(Sales[TOTAL SALE QUANTITY]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: d642d235-486a-45fd-a0cf-ce5286b14f05
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure NetSale =
+			
+			var _CN = SUM(CN[NET SALE  AMOUNT])
+			VAR _DN = SUM(DN[NET SALE  AMOUNT])
+			VAR _PURCHASE = SUM(Purchase[NET SALE  AMOUNT])
+			VAR _SALE = SUM(Sales[NET SALE  AMOUNT])
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: 17da8bdf-a5e6-4964-af0d-e8bf8ff0fa32
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Gross =
+			
+			var _CN = CALCULATE(SUM(CN[GROSS SALE AMOUNT]))
+			VAR _DN = CALCULATE(SUM(DN[GROSS SALE AMOUNT]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[GROSS SALE AMOUNT]))
+			VAR _SALE = CALCULATE(SUM(Sales[GROSS SALE AMOUNT]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: c44dd499-162d-47a1-99f2-b56cb211de2b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure TotalTax =
+			
+			var _CN = CALCULATE(SUM(CN[CGST+SGST]))
+			VAR _DN = CALCULATE(SUM(DN[CGST+SGST]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[CGST+SGST]))
+			VAR _SALE = CALCULATE(SUM(Sales[CGST+SGST]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: f0b781bb-2f52-413a-927b-31500e58f65c
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Freight =
+			
+			var _CN = CALCULATE(SUM(CN[FREIGHT]))
+			VAR _DN = CALCULATE(SUM(DN[FREIGHT]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[FREIGHT]))
+			VAR _SALE = CALCULATE(SUM(Sales[FREIGHT]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: 445b2023-d06b-447a-ac65-9e9906e611f3
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Insurance =
+			
+			var _CN = CALCULATE(SUM(CN[INSURANCE]))
+			VAR _DN = CALCULATE(SUM(DN[INSURANCE]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[INSURANCE]))
+			VAR _SALE = CALCULATE(SUM(Sales[INSURANCE]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: 73eaa403-5ee1-4695-890f-1ae59a21b393
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure CD_Value =
+			
+			var _CN = CALCULATE(SUM(CN[CD VALUE]))
+			VAR _DN = CALCULATE(SUM(DN[CD VALUE]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[CD VALUE]))
+			VAR _SALE = CALCULATE(SUM(Sales[CD VALUE]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: 1eb52297-c434-41ae-93a3-2ad4dbd2474e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure TD =
+			
+			var _CN = CALCULATE(MAX(CN[TD%]))
+			VAR _DN = CALCULATE(MAX(DN[TD%]))
+			VAR _PURCHASE = CALCULATE(MAX(Purchase[TD%]))
+			VAR _SALE = CALCULATE(MAX(Sales[TD%]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: dcac5246-58a7-498f-ba60-334cea07f588
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Roundoff =
+			
+			var _CN = CALCULATE(SUM(CN[ROUNDOFF]))
+			VAR _DN = CALCULATE(SUM(DN[ROUNDOFF]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[ROUNDOFF]))
+			VAR _SALE = CALCULATE(SUM(Sales[ROUNDOFF]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: ad2ef291-005d-4694-b100-6c568e4f5395
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure courier =
+			
+			var _CN = CALCULATE(SUM(CN[COURIER]))
+			VAR _DN = CALCULATE(SUM(DN[COURIER]))
+			VAR _PURCHASE = CALCULATE(SUM(Purchase[COURIER]))
+			VAR _SALE = CALCULATE(SUM(Sales[COURIER]))
+			
+			RETURN
+			    SWITCH( SELECTEDVALUE(_TRANS_TYPE[TRANSACTION_TYPE]),
+			    "CN" ,     _CN,
+			    "DN",      _DN,
+			    "SALES",   _SALE,
+			    "PURCHASE",_PURCHASE,
+			    0)
+		lineageTag: a019eafa-6814-46a8-8882-11790e1819f9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition _MEASURE = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WMlSKjQUA", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [MEASURE = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"MEASURE", Int64.Type}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"MEASURE"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+
